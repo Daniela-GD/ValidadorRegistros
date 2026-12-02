@@ -1,6 +1,6 @@
 # Validador de Registros y Modelado de Entidades
 
-## 1. Descripción del proyecto
+## Descripción del proyecto
 
 El proyecto consiste en desarrollar un programa en Java que permite gestionar y validar registros de sensores ambientales.
 
@@ -8,11 +8,11 @@ Su objetivo es comprobar que los datos almacenados cumplan con determinadas cond
 
 También permite demostrar el uso de tipos de datos primitivos, clases, objetos y arreglos en Java.
 
-## 2. Objetivo general
+## Objetivo general
 
 Desarrollar un programa que permita almacenar diferentes registros de sensores ambientales y validar su información mediante reglas establecidas, identificando datos correctos e incorrectos.
 
-## 3. Flujo del programa
+## Flujo del programa
 
 El programa sigue el siguiente flujo:
 
@@ -28,7 +28,7 @@ El programa sigue el siguiente flujo:
 10. Se contabilizan los registros válidos e inválidos.
 11. Finalmente, se presenta un resumen de los resultados.
 
-## 4. Descripción de las clases
+## Descripción de las clases
 
 ### RegistroSensor.java
 
@@ -54,7 +54,7 @@ Identifica errores como temperaturas fuera de rango, humedad incorrecta, identif
 
 Es la clase principal del proyecto. Se encarga de crear los registros, almacenarlos en un arreglo, ejecutar las validaciones y mostrar los resultados.
 
-## 5. Tipos de datos utilizados
+## Tipos de datos utilizados
 
 | Tipo de dato | Memoria | Rango o capacidad | Aplicación |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Nota: Los tamaños de los tipos primitivos corresponden a las especificaciones d
 - String: permite guardar información textual como la ubicación.
 - LocalDateTime: permite representar la fecha y hora de cada registro.
 
-## 6. Reglas de validación
+## Reglas de validación
 
 El programa aplica las siguientes condiciones:
 
@@ -89,7 +89,7 @@ El programa aplica las siguientes condiciones:
 7. La fecha y hora no deben ser nulas.
 8. Los valores numéricos deben ser finitos.
 
-## 7. Casos de prueba
+## Casos de prueba
 
 Se realizaron cuatro pruebas para comprobar el funcionamiento del programa.
 
@@ -108,7 +108,7 @@ Se realizaron cuatro pruebas para comprobar el funcionamiento del programa.
 
 Las pruebas demuestran que el programa identifica correctamente los registros que cumplen las condiciones y aquellos que contienen información incorrecta.
 
-## 8. Propiedades fundamentales de los algoritmos
+## Propiedades fundamentales de los algoritmos
 
 ### Precisión o definición
 
@@ -122,7 +122,7 @@ El ciclo for recorre una cantidad determinada de registros y termina al llegar a
 
 El método validar() recibe un objeto de tipo RegistroSensor, procesa sus atributos y devuelve un mensaje que indica si el registro es válido o contiene errores.
 
-## 9. Cómo ejecutar el programa
+## Cómo ejecutar el programa
 
 Para ejecutar el proyecto se deben seguir estos pasos:
 
@@ -134,7 +134,7 @@ Para ejecutar el proyecto se deben seguir estos pasos:
 6. Ejecutar el método main.
 7. Consultar los resultados en la consola de IntelliJ IDEA.
 
-## 10. Resultados esperados
+## Resultados esperados
 
 Al ejecutar el programa se mostrarán cuatro registros de sensores ambientales.
 
@@ -144,7 +144,7 @@ Los otros dos serán rechazados porque contienen datos fuera de rango o informac
 
 Al finalizar se mostrará un resumen con el total de registros, la cantidad de registros válidos y la cantidad de registros inválidos.
 
-## 11. Estructura del proyecto
+## Estructura del proyecto
 
 ValidadorRegistros/
 
@@ -154,6 +154,6 @@ ValidadorRegistros/
     - Main.java
 - README.md
 
-## 12. Conclusión
+## Conclusión
 
 El proyecto nos ayuda a entender la importancia de saber el funcionamiento de cada dato dentro de Java, como tambien las clases, objetos y arreglos para mejor organización de la información. Reforzando los conocimientos adquiridos dentro de la materia.
